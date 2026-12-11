@@ -27,7 +27,7 @@
 
 ### このアプリについて
 
-「このアプリについて」を選ぶと、実行中の ProxyIndicatorR のバージョンと「Powered by Mezon-R」の表記を確認できます。
+「このアプリについて」を選ぶと、実行中の ProxyIndicatorR のバージョンと「Created by Mezon-R」の表記を確認できます。
 
 ![ProxyIndicatorR のアイコンとバージョンが表示された「このアプリについて」](images/about.png)
 
