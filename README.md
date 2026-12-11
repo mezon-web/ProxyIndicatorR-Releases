@@ -4,21 +4,24 @@ Windows の通知領域で手動プロキシの状態を確認し、アイコン
 
 ## ダウンロード
 
-**v0.2.0 / Windows x64**　どちらも [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。
+**v0.3.0 / Windows x64**　どちらも [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。
 
 | ダウンロード | 使い方 | ファイルの確認 |
 | --- | --- | --- |
-| **[インストーラ版（EXE）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0-Setup.exe)** | サインイン時に自動起動したい方に。スタートメニューにも登録します。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0-Setup.exe.sha256) |
-| **[ポータブル版（ZIP）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0.zip)** | 好きな場所に展開して使えます。自動起動の設定は表示しません。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0.zip.sha256) |
+| **[インストーラ版（EXE）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.3.0/ProxyIndicatorR-v0.3.0-Setup.exe)** | スタートメニューに登録し、自動起動を選べます。.NET が必要な場合は導入を案内します。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.3.0/ProxyIndicatorR-v0.3.0-Setup.exe.sha256) |
+| **[ポータブル版（ZIP）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.3.0/ProxyIndicatorR-v0.3.0.zip)** | 好きな場所に展開して使えます。自動起動の設定は表示しません。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.3.0/ProxyIndicatorR-v0.3.0.zip.sha256) |
 
-[リリース詳細](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/tag/v0.2.0)
+[使い方ガイド](GUIDE.md) · [リリース詳細](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/tag/v0.3.0)
 
 ## 起動・更新する
 
 旧版や別の配布形式が起動中の場合は、先に通知領域のアイコンを右クリックして「終了」を選んでください。
 
-- **インストーラ版**は `ProxyIndicatorR-v0.2.0-Setup.exe` を実行します。「Windows サインイン時に自動起動」は初回はオフです。後から通知領域のアイコンを右クリックして変更できます。更新時は新版のセットアップを実行すると、現在の自動起動の登録を引き継ぎます。Windows の「インストールされているアプリ」からアンインストールすると、このアプリの自動起動の登録も解除されます。
-- **ポータブル版**は ZIP を展開し、`ProxyIndicatorR-v0.2.0` フォルダーの `ProxyIndicatorR.exe` を起動します。右クリックメニューは「終了」のみです。
+- **インストーラ版**は `ProxyIndicatorR-v0.3.0-Setup.exe` を実行します。「Windows サインイン時に自動起動」は初回はオフです。通知領域のアイコンを右クリックして後から変更できます。
+- **v0.2.0 から更新**する場合、アンインストールは不要です。新版のセットアップで「更新」を選び、「現在の設定を引き継いで更新」または「設定を変更して更新」を選んでください。
+- **ポータブル版**は ZIP を展開し、`ProxyIndicatorR-v0.3.0` フォルダーの `ProxyIndicatorR.exe` を起動します。右クリックメニューは「終了」のみです。
+
+本体を更新せずに設定を変えたり、アプリを修復・削除したりする場合は、[セットアップをもう一度実行](GUIDE.md#メンテナンス)してください。
 
 どちらも EXE と同じフォルダーの `使い方.html` をオフラインで読めます。
 
@@ -34,8 +37,8 @@ Windows の通知領域で手動プロキシの状態を確認し、アイコン
 ダウンロードしたファイルに対応する `.sha256` を取得し、PowerShell で該当するコマンドを実行して値を比較してください。
 
 ```powershell
-Get-FileHash .\ProxyIndicatorR-v0.2.0-Setup.exe -Algorithm SHA256
-Get-FileHash .\ProxyIndicatorR-v0.2.0.zip -Algorithm SHA256
+Get-FileHash .\ProxyIndicatorR-v0.3.0-Setup.exe -Algorithm SHA256
+Get-FileHash .\ProxyIndicatorR-v0.3.0.zip -Algorithm SHA256
 ```
 
 [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases)
