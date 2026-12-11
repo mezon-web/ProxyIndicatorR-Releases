@@ -4,17 +4,23 @@ Windows の通知領域で手動プロキシの状態を確認し、アイコン
 
 ## ダウンロード
 
-**v0.1.6 / Windows x64**
+**v0.2.0 / Windows x64**　どちらも [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。
 
-- **[ProxyIndicatorR-v0.1.6.zip をダウンロード](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.1.6/ProxyIndicatorR-v0.1.6.zip)**
-- [ZIP の SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.1.6/ProxyIndicatorR-v0.1.6.zip.sha256)
-- [リリース詳細](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/tag/v0.1.6)
+| ダウンロード | 使い方 | ファイルの確認 |
+| --- | --- | --- |
+| **[インストーラ版（EXE）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0-Setup.exe)** | サインイン時に自動起動したい方に。スタートメニューにも登録します。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0-Setup.exe.sha256) |
+| **[ポータブル版（ZIP）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0.zip)** | 好きな場所に展開して使えます。自動起動の設定は表示しません。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.2.0/ProxyIndicatorR-v0.2.0.zip.sha256) |
 
-## 起動する
+[リリース詳細](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/tag/v0.2.0)
 
-1. Windows x64 に **.NET 10 Desktop Runtime（x64）** をインストールします。[Microsoft のダウンロードページ](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)
-2. 上のリンクから `ProxyIndicatorR-v0.1.6.zip` をダウンロードして展開します。
-3. `ProxyIndicatorR-v0.1.6` フォルダーの `ProxyIndicatorR.exe` を起動します。同じフォルダーの `使い方.html` はオフラインで読めます。
+## 起動・更新する
+
+旧版や別の配布形式が起動中の場合は、先に通知領域のアイコンを右クリックして「終了」を選んでください。
+
+- **インストーラ版**は `ProxyIndicatorR-v0.2.0-Setup.exe` を実行します。「Windows サインイン時に自動起動」は初回はオフです。後から通知領域のアイコンを右クリックして変更できます。更新時は新版のセットアップを実行すると、現在の自動起動の登録を引き継ぎます。Windows の「インストールされているアプリ」からアンインストールすると、このアプリの自動起動の登録も解除されます。
+- **ポータブル版**は ZIP を展開し、`ProxyIndicatorR-v0.2.0` フォルダーの `ProxyIndicatorR.exe` を起動します。右クリックメニューは「終了」のみです。
+
+どちらも EXE と同じフォルダーの `使い方.html` をオフラインで読めます。
 
 ## 操作する
 
@@ -25,10 +31,11 @@ Windows の通知領域で手動プロキシの状態を確認し、アイコン
 
 ## ダウンロードを確認する
 
-Release から ZIP と同名の `.sha256` ファイルも取得できます。PowerShell で ZIP の SHA-256 を計算し、ファイルに記載された値と比較してください。
+ダウンロードしたファイルに対応する `.sha256` を取得し、PowerShell で該当するコマンドを実行して値を比較してください。
 
 ```powershell
-Get-FileHash .\ProxyIndicatorR-v0.1.6.zip -Algorithm SHA256
+Get-FileHash .\ProxyIndicatorR-v0.2.0-Setup.exe -Algorithm SHA256
+Get-FileHash .\ProxyIndicatorR-v0.2.0.zip -Algorithm SHA256
 ```
 
 [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases)
