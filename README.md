@@ -53,3 +53,7 @@ Get-FileHash .\ProxyIndicatorR-v0.4.0.zip -Algorithm SHA256
 ## クレジット
 
 開発・発行　Mezon-R　｜　© 2026 Mezon-R
+
+---
+
+**[Mezon-R 総合カタログ](https://github.com/mezon-web)**　ほかのゲームやWindowsアプリを画像付きで紹介しています。
