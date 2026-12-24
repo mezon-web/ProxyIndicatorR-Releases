@@ -1,4 +1,4 @@
-# ProxyIndicatorR
+# ProxyIndicatorR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=UHJveHlJbmRpY2F0b3JS)</sup></sub>
 
 Windows の通知領域で手動プロキシの状態を確認し、アイコンの左クリックで ON／OFF を切り替えられます。自動検出、セットアップスクリプト、保存済みサーバー、除外一覧は保持します。
 
@@ -9,7 +9,7 @@ Windows の通知領域で手動プロキシの状態を確認し、アイコン
 | **[インストーラー版 EXE（約2.3 MB）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.4.0/ProxyIndicatorR-v0.4.0-Setup.exe)** | スタートメニューに登録し、自動起動を選べます。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.4.0/ProxyIndicatorR-v0.4.0-Setup.exe.sha256) |
 | **[ポータブル版 ZIP（約282 KB）](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.4.0/ProxyIndicatorR-v0.4.0.zip)** | 展開して起動します。自動起動の設定はありません。 | [SHA-256](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/download/v0.4.0/ProxyIndicatorR-v0.4.0.zip.sha256) |
 
-[使い方](GUIDE.md)　｜　[更新内容](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/tag/v0.4.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases)
+<sup>[使い方](GUIDE.md)　｜　[更新内容](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases/tag/v0.4.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/ProxyIndicatorR-Releases/releases)</sup>
 
 どちらも [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。インストーラー版は未導入の場合にセットアップで導入を選べます。ポータブル版は先に導入してください。
 
